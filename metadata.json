@@ -1,0 +1,6 @@
+{
+  "name": "API HUB",
+  "description": "One Hub. Every API. Live Data. A developer-focused API integration, testing, and live monitoring dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

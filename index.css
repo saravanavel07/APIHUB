@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-dark: #050805;
+    --panel-dark: #0B110C;
+    --panel-secondary: #101810;
+    --primary-green: #00FF66;
+    --dark-green: #063D20;
+    --muted-green: #1F4229;
+    --text-primary: #F5F5F5;
+    --text-muted: #7D8B82;
+    --color-error: #FF4D4D;
+    --color-warning: #FFC857;
+  }
+
+  body {
+    background-color: #050805;
+    color: #F5F5F5;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'IBM Plex Mono', 'JetBrains Mono', monospace;
+    font-feature-settings: "tnum" 1;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom Scrollbar for Developer Terminal feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #080D08;
+}
+::-webkit-scrollbar-thumb {
+  background: #19331D;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00FF66;
+}
+
+/* Dot Grid Background Pattern */
+.bg-dot-grid {
+  background-image: radial-gradient(#0c2a13 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.bg-dot-grid-dense {
+  background-image: radial-gradient(#083818 1.2px, transparent 1.2px);
+  background-size: 16px 16px;
+}
+
+/* Subtle glowing accent utilities */
+.glow-green-sm {
+  box-shadow: 0 0 12px -2px rgba(0, 255, 102, 0.25);
+}
+
+.glow-green-md {
+  box-shadow: 0 0 24px -4px rgba(0, 255, 102, 0.35);
+}
+
+.border-glow-hover:hover {
+  border-color: rgba(0, 255, 102, 0.4);
+  box-shadow: 0 0 16px -4px rgba(0, 255, 102, 0.2);
+}
+
+/* Terminal Cursor Blink */
+@keyframes cursorBlink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.terminal-cursor {
+  display: inline-block;
+  width: 8px;
+  height: 15px;
+  background-color: #00FF66;
+  vertical-align: middle;
+  animation: cursorBlink 1s infinite;
+}
