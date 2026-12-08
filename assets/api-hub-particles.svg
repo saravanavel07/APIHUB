@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-label="Animated green API HUB particles">
+  <defs>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#00ff66" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#00ff66" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop stop-color="#00ff66" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#00ff66" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#00ff66" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="18" fill="#050805"/>
+  <path d="M0 130 Q300 60 600 130 T1200 130 M0 180 Q300 110 600 180 T1200 180 M0 80 Q300 150 600 80 T1200 80" fill="none" stroke="url(#line)" stroke-width="1"/>
+  <g fill="#00ff66">
+    <circle cx="70" cy="200" r="2"><animate attributeName="cy" values="200;32;200" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values=".12;.9;.12" dur="7s" repeatCount="indefinite"/></circle>
+    <circle cx="165" cy="76" r="1.7"><animate attributeName="cy" values="76;218;76" dur="8s" begin="-2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.8;.15" dur="8s" begin="-2s" repeatCount="indefinite"/></circle>
+    <circle cx="255" cy="155" r="2.4"><animate attributeName="cy" values="155;42;155" dur="9s" begin="-4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".12;.9;.12" dur="9s" begin="-4s" repeatCount="indefinite"/></circle>
+    <circle cx="355" cy="45" r="1.6"><animate attributeName="cy" values="45;206;45" dur="6s" begin="-1s" repeatCount="indefinite"/><animate attributeName="opacity" values=".1;.75;.1" dur="6s" begin="-1s" repeatCount="indefinite"/></circle>
+    <circle cx="450" cy="215" r="2"><animate attributeName="cy" values="215;62;215" dur="8s" begin="-3s" repeatCount="indefinite"/><animate attributeName="opacity" values=".12;.85;.12" dur="8s" begin="-3s" repeatCount="indefinite"/></circle>
+    <circle cx="550" cy="90" r="1.5"><animate attributeName="cy" values="90;225;90" dur="7s" begin="-5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".12;.9;.12" dur="7s" begin="-5s" repeatCount="indefinite"/></circle>
+    <circle cx="650" cy="190" r="2.3"><animate attributeName="cy" values="190;38;190" dur="9s" begin="-2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".12;.8;.12" dur="9s" begin="-2s" repeatCount="indefinite"/></circle>
+    <circle cx="750" cy="55" r="1.8"><animate attributeName="cy" values="55;220;55" dur="8s" begin="-6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".12;.9;.12" dur="8s" begin="-6s" repeatCount="indefinite"/></circle>
+    <circle cx="850" cy="210" r="2"><animate attributeName="cy" values="210;48;210" dur="7s" begin="-3s" repeatCount="indefinite"/><animate attributeName="opacity" values=".12;.8;.12" dur="7s" begin="-3s" repeatCount="indefinite"/></circle>
+    <circle cx="950" cy="86" r="1.6"><animate attributeName="cy" values="86;224;86" dur="9s" begin="-1s" repeatCount="indefinite"/><animate attributeName="opacity" values=".12;.9;.12" dur="9s" begin="-1s" repeatCount="indefinite"/></circle>
+    <circle cx="1050" cy="175" r="2.2"><animate attributeName="cy" values="175;42;175" dur="8s" begin="-4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".12;.8;.12" dur="8s" begin="-4s" repeatCount="indefinite"/></circle>
+    <circle cx="1140" cy="60" r="1.7"><animate attributeName="cy" values="60;210;60" dur="6s" begin="-2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".12;.9;.12" dur="6s" begin="-2s" repeatCount="indefinite"/></circle>
+  </g>
+  <g fill="url(#glow)" opacity=".55">
+    <circle cx="255" cy="155" r="10"><animate attributeName="cy" values="155;42;155" dur="9s" begin="-4s" repeatCount="indefinite"/></circle>
+    <circle cx="650" cy="190" r="11"><animate attributeName="cy" values="190;38;190" dur="9s" begin="-2s" repeatCount="indefinite"/></circle>
+    <circle cx="1050" cy="175" r="10"><animate attributeName="cy" values="175;42;175" dur="8s" begin="-4s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>

@@ -1,159 +1,117 @@
 <div align="center">
+  <img src="https://raw.githubusercontent.com/saravanavel07/APIHUB/main/assets/api-hub-particles.svg" alt="Animated green API HUB particle field" width="100%" />
+  <br />
+  <img src="https://raw.githubusercontent.com/saravanavel07/APIHUB/main/api-hub-logo.svg" alt="API HUB original logo" width="180" />
 
-# API HUB
+  <h1>API HUB</h1>
+  <p><strong>One Hub. Every API. Live Data.</strong></p>
+  <p>A developer-focused workspace for exploring APIs, testing requests, and monitoring service health.</p>
 
-**One Hub. Every API. Live Data.**
-
-*A unified, developer-focused API integration, testing workbench, and real-time monitoring console.*
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-00FF66.svg)](https://opensource.org/licenses/MIT)
-[![Node.js](https://img.shields.io/badge/Runtime-Node.js%20v20%20%7C%20FastAPI-063D20.svg)]()
-[![TypeScript](https://img.shields.io/badge/Language-TypeScript%20%26%20Python-00FF66.svg)]()
-[![Status](https://img.shields.io/badge/Status-Production%20Ready-00FF66.svg)]()
-
+  <p>
+    <img src="https://img.shields.io/badge/TypeScript-93.8%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript 93.8%" />
+    <img src="https://img.shields.io/badge/Python-5.5%25-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 5.5%" />
+    <img src="https://img.shields.io/badge/Other-0.7%25-6B7280?style=for-the-badge" alt="Other 0.7%" />
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=111827" alt="React" />
+    <img src="https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+    <img src="https://img.shields.io/badge/Express-4-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+    <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+    <img src="https://img.shields.io/badge/FastAPI-Python-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  </p>
 </div>
 
 ---
 
-## 📌 Overview
+## About
 
-**API HUB** is a high-performance developer command center designed to aggregate, normalize, test, and monitor diverse REST APIs within a single dark-mode, terminal-grade interface. Built with an anti-slop developer philosophy, it strictly avoids fabricated statistics, artificial delays, or fake payloads. Every metric, roundtrip latency, and status code reflects authentic upstream network communication.
+API HUB brings commonly used live data services and developer tools into one dashboard. Its TypeScript/React frontend connects to an Express gateway, which provides API integrations, request timing, health checks, and an API testing workbench. Python/FastAPI service code and tests are also included in the repository.
 
----
+## Features
 
-## ⚡ Key Capabilities
+- **API modules:** Weather, NASA Astronomy Picture of the Day, GitHub profiles, JSONPlaceholder, currency conversion, developer news, and quotes.
+- **Request workbench:** Send HTTP requests through the app's `/api/tester` endpoint and inspect response data, headers, status, and latency.
+- **Monitoring:** Check upstream service health and view request metrics and latency history.
+- **Developer tools:** Interactive API docs at `/docs`, command palette, JSON viewer, mock data tools, and terminal-style event logs.
+- **Credential configuration:** Optional service keys are read from environment variables on the server.
+- **Original branding:** Uses the project's own `api-hub-logo.svg`, paired with a lightweight animated particle banner in `assets/api-hub-particles.svg`.
 
-- 🛰️ **Unified Gateway Architecture**: Single proxy layer preventing CORS issues, masking private tokens, and normalizing error responses across external services.
-- ⚡ **Real Latency Telemetry**: Microsecond timing of requests with real-time SVG sparklines, peak latency calculations, and request counters.
-- ⌨️ **Command Palette (`Cmd+K` / `Ctrl+K`)**: Global keyboard-driven command palette for instant navigation across all API modules, console sections, Swagger docs, and developer utilities.
-- 🧪 **API Tester Workbench**: Integrated HTTP client supporting `GET`, `POST`, `PUT`, and `DELETE`, complete with custom header injectors, JSON body formatting, syntax highlighting, and SSRF filtering.
-- 📟 **Developer Terminal Stream**: Live event bus logging network dispatches, HTTP status codes, error traces, and system boot procedures.
-- 📊 **Watchdog Monitoring Matrix**: Automated background ping probes across 7 upstream services with degradation thresholds.
-- 🔒 **Credential Vault**: Client and server-side secret management with masked inputs, zero hardcoding policies, and `.env` synchronization.
-- 📖 **Interactive OpenAPI Specs**: Integrated Swagger UI available at `/docs` with interactive parameter experimentation.
+## Tech stack
 
----
+| Area | Technologies |
+| --- | --- |
+| Frontend | React 19, TypeScript, Vite 8, Tailwind CSS 4 |
+| UI and motion | Lucide React, Motion |
+| Node gateway | Express 4, TypeScript, `tsx` |
+| Python services | Python, FastAPI, Uvicorn, HTTPX, Pydantic |
+| Tests | Pytest (Python test files included) |
 
-## 🔌 Integrated API Modules
+## Quick start
 
-| Module | Upstream Provider | Endpoint | Telemetry & Features |
-|---|---|---|---|
-| **Weather** | Open-Meteo REST | `GET /api/weather` | Global city search, feels-like temperature, wind, humidity, 5-day forecast |
-| **NASA APOD** | NASA Planetary Data | `GET /api/nasa` | Daily astrophysics frame, historical calendar lookup, explanation, HD view |
-| **GitHub** | GitHub REST API v3 | `GET /api/github/:user` | Profile stats, followers, repos, stars, forks, language badges |
-| **JSONPlaceholder** | JSONPlaceholder | `GET /api/posts` | Mock entity queries, post ID filtering, status benchmarking |
-| **Currency** | Open Exchange Rates | `GET /api/currency` | Spot conversions across major world currencies, spread calculations |
-| **News** | DEV Community Wire | `GET /api/news` | Real-time engineering writeups, topic filtering (Python, AI, DevOps) |
-| **Quote Engine** | Quotation Service | `GET /api/quote` | Software philosophy quotes with author attribution |
-| **Workbench** | API Hub Proxy | `POST /api/tester` | Custom developer HTTP workbench with SSRF security guardrails |
+### Requirements
 
----
+- Node.js and npm
+- Python and pip (only if you plan to use the Python service code)
 
-## 🏗️ Architecture
-
-```text
-               ┌───────────────────────────────┐
-               │    Developer / Web Client     │
-               └───────────────┬───────────────┘
-                               │ HTTPS / JSON
-                               ▼
-               ┌───────────────────────────────┐
-               │        API HUB GATEWAY        │
-               │   (Express / FastAPI Core)    │
-               ├───────────────────────────────┤
-               │ • Real Latency Tracking       │
-               │ • Header & Credential Masking │
-               │ • Error Normalization (4xx/5xx│
-               │ • Request Proxy (CORS Bypass) │
-               │ • Interactive OpenAPI /docs   │
-               └───────┬───────────────┬───────┘
-                       │               │
-        ┌──────────────┼───────────────┼──────────────┐
-        ▼              ▼               ▼              ▼
-   Open-Meteo      NASA APOD      GitHub v3     Exchange Rates
-  (Weather API)    (Space API)    (User/Repos)   (Currency API)
-```
-
----
-
-## 🚀 Quick Start
-
-### 1. Clone & Install Dependencies
+### Run the TypeScript app
 
 ```bash
-# Clone the repository
-git clone https://github.com/saravanavel/api-hub.git
-cd api-hub
-
-# Install Node.js dependencies
+git clone https://github.com/saravanavel07/APIHUB.git
+cd APIHUB
 npm install
-```
-
-### 2. Configure Environment
-
-Copy the template configuration:
-```bash
-cp .env.example .env
-```
-
-Edit `.env` with your preferred credentials:
-```env
-NASA_API_KEY=DEMO_KEY
-GITHUB_TOKEN=
-PORT=3000
-```
-
-### 3. Run Development Server
-
-```bash
-# Start full-stack gateway and Vite frontend
+cp env.example .env
 npm run dev
 ```
 
-The application will be live at `http://localhost:3000`.
-The OpenAPI documentation is accessible at `http://localhost:3000/docs`.
+Open [http://localhost:3000](http://localhost:3000). The Express server also serves the interactive docs at [http://localhost:3000/docs](http://localhost:3000/docs).
 
----
-
-## 🐍 Alternative Python Backend (FastAPI)
-
-API HUB includes a production-ready Python FastAPI backend in the `/backend` directory:
+Useful scripts:
 
 ```bash
-# Set up virtual environment
-python -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
-
-# Install Python requirements
-pip install -r requirements.txt
-
-# Run FastAPI server
-uvicorn backend.main:app --port 8000 --reload
-
-# Run Python unit tests
-pytest tests/
+npm run build  # Build the frontend
+npm run lint   # Run the TypeScript check
+npm start      # Start the server
 ```
 
----
+### Configure API keys
 
-## 🛡️ Security Best Practices
+Edit `.env` as needed. Most integrations work without optional keys; see [`env.example`](env.example) for the available settings and defaults.
 
-1. **Token Masking**: No client-side exposure of backend API tokens.
-2. **SSRF Guardrails**: The `/api/tester` endpoint strictly rejects local network, loopback (`127.0.0.1`), and Cloud metadata addresses (`169.254.169.254`).
-3. **Graceful Degraded States**: When an upstream provider experiences downtime or rate limits (e.g., NASA 429), API HUB provides transparent status codes rather than masked fallback data.
+| Variable | Purpose |
+| --- | --- |
+| `NASA_API_KEY` | NASA APOD access; defaults to `DEMO_KEY` |
+| `GITHUB_TOKEN` | Optional GitHub API token for a higher API rate limit |
+| `NEWS_API_KEY` | Optional NewsAPI key; without it the app uses the DEV Community feed |
+| `PORT` | Server port; defaults to `3000` |
 
----
+Keep real credentials private: do not commit your `.env` file or paste secrets into public issues.
 
-## 👨‍💻 Developer & Author
+## API routes
 
-**Saravana Vel**  
-*Aspiring Data Analyst | Python | SQL | Data Analytics*
+| Route | Purpose |
+| --- | --- |
+| `GET /api/health` | Service health and request totals |
+| `GET /api/metrics` | Latency history and request metrics |
+| `GET /api/weather?city=London` | Weather and forecast data |
+| `GET /api/nasa` | NASA APOD data |
+| `GET /api/github/:username` | Public GitHub profile and repositories |
+| `GET /api/posts` | JSONPlaceholder posts |
+| `GET /api/currency?from=USD&to=INR` | Currency conversion |
+| `GET /api/news?topic=technology` | Developer news feed |
+| `GET /api/quote` | Quote service |
+| `POST /api/tester` | Proxy a developer HTTP request |
+| `GET /api/monitoring` | Probe configured upstream integrations |
+| `GET /docs` | Interactive API documentation |
 
-- GitHub: [@saravanavel](https://github.com/saravanavel)
-- Project: **API HUB — One Hub. Every API. Live Data.**
+## Repository map
 
----
+- `App.tsx`, `main.tsx` — React application entry points
+- `*Module.tsx` — Dashboard feature modules
+- `server.ts` — Express server and TypeScript API routes
+- `api-hub-logo.svg` — Original API HUB mark
+- `assets/api-hub-particles.svg` — Animated README particle banner
+- `main.py`, `*_*.py`, `requirements.txt` — Python service code and dependencies
 
-## 📄 License
+## License
 
-This project is open-source software licensed under the [MIT License](LICENSE).
+This project is released under the [MIT License](LICENSE).
